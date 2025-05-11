@@ -123,6 +123,9 @@ pip install pydicom numpy Pillow pyperclip
 * **Pelvic Incidence**: Anatomical PI calculated via vector between hip and sacral endplate.
 * **Global SVA**: Horizontal distance from C7 plumbline to S1 posterior landmark.
 
+Example Image:
+![WhatsApp Image 2025-05-11 at 11 43 30](https://github.com/user-attachments/assets/7dbf44ea-9244-45cc-9470-5a2d8e9bd3af)
+
 ---
 
 ## 7. Tips & Troubleshooting
