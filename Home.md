@@ -1,4 +1,4 @@
-# SpineForge Planner Wiki - Version 0.4
+# SpineForge Planner Wiki
 Welcome to the SpineForge Planner user guide. This document is designed for neurosurgeons and radiologists who wish to leverage interactive DICOM-based measurements of key spinal and pelvic parameters. Follow each section to install, launch, and operate the tool effectively.
 
 ---
