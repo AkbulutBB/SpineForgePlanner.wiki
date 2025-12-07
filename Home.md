@@ -113,7 +113,7 @@ pip3 install pyscreenshot
 
 5. **Run the application:**
 ```bash
-python3 SFP-Ver0.4.py
+python3 SFP-Ver0.x.py
 ```
 
 **Alternative macOS Installation (using system Python):**
